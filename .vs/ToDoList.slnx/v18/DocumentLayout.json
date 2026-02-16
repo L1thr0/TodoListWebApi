@@ -1,0 +1,610 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\models\\projectuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\models\\projectuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\mapper\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\mapper\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\controllers\\todoitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\controllers\\todoitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\migrations\\20260216141539_userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\migrations\\20260216141539_userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\todolistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\todolistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\repository\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\repository\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\interfaces\\itodolistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\interfaces\\itodolistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\interfaces\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\interfaces\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\interfaces\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\interfaces\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\dto\\todoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\dto\\todoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\repository\\todolistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\repository\\todolistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\repository\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\repository\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\migrations\\20260215005843_bug-fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\migrations\\20260215005843_bug-fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\migrations\\20260216143358_standartuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\migrations\\20260216143358_standartuserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|c:\\users\\oleg\\source\\repos\\todolist\\todolist\\migrations\\20260216113024_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD40A2D-545E-C111-D437-1BE9E9C2C98C}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\migrations\\20260216113024_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ToDoList\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:20:57.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ToDoList\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T11:21:42.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\Project.cs",
+              "RelativeToolTip": "ToDoList\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:36:20.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectUser.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\ProjectUser.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Models\\ProjectUser.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\ProjectUser.cs",
+              "RelativeToolTip": "ToDoList\\Models\\ProjectUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:09:47.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\TodoItem.cs",
+              "RelativeToolTip": "ToDoList\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T12:31:56.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoList.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\TodoList.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Models\\TodoList.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\TodoList.cs",
+              "RelativeToolTip": "ToDoList\\Models\\TodoList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T10:41:47.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Models\\User.cs",
+              "RelativeToolTip": "ToDoList\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:09:34.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Data\\DataContext.cs",
+              "RelativeToolTip": "ToDoList\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T01:20:08.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "ToDoList\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T12:42:15.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\appsettings.json",
+              "RelativeDocumentMoniker": "ToDoList\\appsettings.json",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\appsettings.json",
+              "RelativeToolTip": "ToDoList\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T12:48:19.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\CreateUserDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:54:42.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\RegisterUserDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:31:58.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "ToDoList\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T10:57:08.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "ToDoList\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T11:14:45.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\UserDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T11:24:06.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\ProjectDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\ProjectDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\ProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:09:41.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Mapper\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Mapper\\MappingProfiles.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Mapper\\MappingProfiles.cs",
+              "RelativeToolTip": "ToDoList\\Mapper\\MappingProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:39:46.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TodoItemController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\TodoItemController.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Controllers\\TodoItemController.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\TodoItemController.cs",
+              "RelativeToolTip": "ToDoList\\Controllers\\TodoItemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:06:14.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\LoginUserDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\LoginUserDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\LoginUserDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\LoginUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:15:44.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260216143358_StandartUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216143358_StandartUserRole.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Migrations\\20260216143358_StandartUserRole.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216143358_StandartUserRole.cs",
+              "RelativeToolTip": "ToDoList\\Migrations\\20260216143358_StandartUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:33:58.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ToDoList\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ToDoList\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-14T22:51:01.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ToDoList.csproj",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\ToDoList.csproj",
+              "RelativeDocumentMoniker": "ToDoList\\ToDoList.csproj",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\ToDoList.csproj",
+              "RelativeToolTip": "ToDoList\\ToDoList.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T13:44:30.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Program.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Program.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Program.cs",
+              "RelativeToolTip": "ToDoList\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:40:48.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TodoListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\TodoListDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\TodoListDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\TodoListDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\TodoListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T13:12:27.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260216141539_UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216141539_UserRole.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Migrations\\20260216141539_UserRole.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216141539_UserRole.cs",
+              "RelativeToolTip": "ToDoList\\Migrations\\20260216141539_UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:15:40.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260216113024_Identity.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216113024_Identity.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Migrations\\20260216113024_Identity.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260216113024_Identity.cs",
+              "RelativeToolTip": "ToDoList\\Migrations\\20260216113024_Identity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:30:24.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Repository\\ProjectRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\ProjectRepository.cs",
+              "RelativeToolTip": "ToDoList\\Repository\\ProjectRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T12:37:43.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ITodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\ITodoItemRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Interfaces\\ITodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\ITodoItemRepository.cs",
+              "RelativeToolTip": "ToDoList\\Interfaces\\ITodoItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:57:47.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DataContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Migrations\\DataContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeToolTip": "ToDoList\\Migrations\\DataContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T01:21:10.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ITodoListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\ITodoListRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Interfaces\\ITodoListRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\ITodoListRepository.cs",
+              "RelativeToolTip": "ToDoList\\Interfaces\\ITodoListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T10:40:52.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Interfaces\\IProjectRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Interfaces\\IProjectRepository.cs",
+              "RelativeToolTip": "ToDoList\\Interfaces\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:35:58.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TodoItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\TodoItemDto.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Dto\\TodoItemDto.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Dto\\TodoItemDto.cs",
+              "RelativeToolTip": "ToDoList\\Dto\\TodoItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:42:12.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TodoListController.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\TodoListController.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Controllers\\TodoListController.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Controllers\\TodoListController.cs",
+              "RelativeToolTip": "ToDoList\\Controllers\\TodoListController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwJIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:03:15.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TodoListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\TodoListRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Repository\\TodoListRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\TodoListRepository.cs",
+              "RelativeToolTip": "ToDoList\\Repository\\TodoListRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T20:56:17.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\TodoItemRepository.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Repository\\TodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Repository\\TodoItemRepository.cs",
+              "RelativeToolTip": "ToDoList\\Repository\\TodoItemRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:59:45.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260215005843_bug-fix.cs",
+              "DocumentMoniker": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260215005843_bug-fix.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Migrations\\20260215005843_bug-fix.cs",
+              "ToolTip": "C:\\Users\\Oleg\\source\\repos\\ToDoList\\ToDoList\\Migrations\\20260215005843_bug-fix.cs",
+              "RelativeToolTip": "ToDoList\\Migrations\\20260215005843_bug-fix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T00:58:43.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
